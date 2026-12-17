@@ -78,11 +78,7 @@ If you don't pass `backButton`, the back button redirects to the `/` path and us
 
 #### Render prop
 
-The `ContentWrapper` uses the render prop pattern and returns an object to its children with the following props:
-
-| Prop name | Type | Description |
-| --- | --- | --- |
-| `handleError` | `Function` | Shows a generic error message on the page. The user can dismiss the message. |
+The `ContentWrapper` uses the render prop pattern. It passes an object to its `children` function with the `handleError` property, a `Function` that shows a generic error message on the page. The user can dismiss the message.
 
 ### BaseLoading
 
